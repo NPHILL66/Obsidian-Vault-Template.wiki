@@ -10,56 +10,56 @@
 ### Step 2: Import Dashboard Files
 
 📁 Vault Name
-  📁 Library
-     📁 Dashboards Files (main entry point)
-     📁 Files and Attachments (single place for all files and attachments)
-     📁 Homepage Base Files
-     📁 Icons (local copies for interface or notes)
-     📁 Project Reference Bases
-     📁 Project Task Bases
-     📁 Templates
+> 📁 Library
+> > 📁 Dashboards Files (main entry point)
+> > 📁 Files and Attachments (single place for all files and attachments)
+> > 📁 Homepage Base Files
+> > 📁 Icons (local copies for interface or notes)
+> > 📁 Project Reference Bases
+> > 📁 Project Task Bases
+> > 📁 Templates
  
- 📁 Personal Development
-     📄 [Daily Wins]
-     📄 [How I get myself unstuck]
-     📄 [Journals]
-     📄 [Questions to ask myself]
+📁 Personal Development
+> 📄 [Daily Wins]
+> 📄 [How I get myself unstuck]
+> 📄 [Journals]
+> 📄 [Questions to ask myself]
 
 📁 Platforms
-     📄 [Platform Name] (sub-dashboard)
-        📄 [Plaform Notes]
+> 📄 [Platform Name] (sub-dashboard)
+> > 📄 [Plaform Notes]
 
 📁 Project References
-     📄 [Project Reference Name] (sub-dashboard)
-        📄 [Project Reference Notes]
+> 📄 [Project Reference Name] (sub-dashboard)
+> > 📄 [Project Reference Notes]
 
 📁 Project Tasks
-     📄 [Project Name] (sub-dashboard)
-        📄 [Project Notes]
+> 📄 [Project Name] (sub-dashboard)
+> > 📄 [Project Notes]
 
 📁 Work Vaults (create new work vaults inside this folder. Alternatively keep a blank template and make a copy)
-  📁 [Company Name 1]
-     📁 Department
-        📁 Issues
-        📁 Meetings
-        📁 Projects
-        📁 Reminders
-        📁 Tasks
-        📁 Testing
-     📁 General Knowledge
-     📁 Reference (Bases)
-     📁 Systems
-  📁 [Company Name 2]
-     📁 Department
-        📁 Issues
-        📁 Meetings
-        📁 Projects
-        📁 Reminders
-        📁 Tasks
-        📁 Testing
-     📁 General Knowledge
-     📁 Reference (Bases)
-     📁 Systems
+> 📁 [Company Name 1]
+> >📁 Department
+> > > 📁 Issues
+> > > 📁 Meetings
+> > > 📁 Projects
+> > > 📁 Reminders
+> > > 📁 Tasks
+> > > 📁 Testing
+> > 📁 General Knowledge
+> > 📁 Reference (Bases)
+> > 📁 Systems
+> 📁 [Company Name 2]
+> > 📁 Department
+> > > 📁 Issues
+> > > 📁 Meetings
+> > > 📁 Projects
+> > > 📁 Reminders
+> > > 📁 Tasks
+> > > 📁 Testing
+> > 📁 General Knowledge
+> > 📁 Reference (Bases)
+> > 📁 Systems
 
 
 1. Download the template files
