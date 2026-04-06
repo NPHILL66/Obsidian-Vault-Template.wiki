@@ -1,18 +1,3 @@
-
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Requirements](#requirements)
-3. [Installation & Setup](#installation--setup)
-4. [Features & Components](#features--components)
-5. [Usage Guide](#usage-guide)
-6. [Customization for Developers](#customization-for-developers)
-7. [Best Practices](#best-practices)
-8. [Troubleshooting](#troubleshooting)
-
----
-
-## Introduction
-
 This Obsidian Dashboard Template is a comprehensive system designed to organize and manage your work-related information in one centralized location. Whether you're tracking projects, managing tasks, documenting issues, or testing platforms, this template provides a structured approach to information management using interactive database and table views.
 
 ### What You'll Get
