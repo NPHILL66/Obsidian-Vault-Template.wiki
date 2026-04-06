@@ -1,4 +1,4 @@
-Company-Specific Organization (Work Vault)
+Work Vault
 Each company folder contains:
 
 **Department Folder:**
