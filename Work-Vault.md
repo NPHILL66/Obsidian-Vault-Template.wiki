@@ -18,9 +18,10 @@ Each company folder contains:
 - Best practices and standards
 
 **Systems Folder:**
-- IT infrastructure documentation
+- Infrastructure documentation
 - System access and permissions
 - Technical architecture
 - Integration documentation
+- Platform specific process documentation
 
 All notes use frontmatter (`Parent: work`, `Project:`, `Platform:`) to link across folders.
