@@ -1,4 +1,4 @@
-### Step 3: Configure Frontmatter
+Configure Frontmatter
 
 All notes should include frontmatter with the following structure:
 
