@@ -4,3 +4,5 @@ Organized reference materials for each project type:
 - **Decisions** - Past decisions and their rationale
 - **Links** - External resources and documentation
 - **Templates** - Reusable templates for common work items
+
+Linked via `Project:` frontmatter for automatic organization.
