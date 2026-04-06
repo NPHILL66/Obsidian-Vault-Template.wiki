@@ -1,4 +1,4 @@
-### Step 1: Install Meta Bind Plugin
+### Install Meta Bind Plugin
 
 1. Open **Obsidian Settings** (gear icon)
 2. Navigate to **Community plugins** → **Browse**
@@ -7,7 +7,7 @@
 5. Click **Enable** to activate the plugin
 6. Close settings
 
-### Step 2: Import Dashboard Files
+### Import Dashboard Files
 
 📁 Vault Name
 > 📁 Library
